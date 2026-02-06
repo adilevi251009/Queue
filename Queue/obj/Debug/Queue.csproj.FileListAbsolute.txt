@@ -1,0 +1,10 @@
+C:\Users\User\source\repos\Queue\Queue\bin\Debug\Queue.exe.config
+C:\Users\User\source\repos\Queue\Queue\bin\Debug\Queue.exe
+C:\Users\User\source\repos\Queue\Queue\bin\Debug\Queue.pdb
+C:\Users\User\source\repos\Queue\Queue\bin\Debug\Unit4.dll
+C:\Users\User\source\repos\Queue\Queue\obj\Debug\Queue.csproj.AssemblyReference.cache
+C:\Users\User\source\repos\Queue\Queue\obj\Debug\Queue.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\Queue\Queue\obj\Debug\Queue.csproj.Up2Date
+C:\Users\User\source\repos\Queue\Queue\obj\Debug\Queue.exe
+C:\Users\User\source\repos\Queue\Queue\obj\Debug\Queue.pdb
+C:\Users\User\source\repos\Queue\Queue\obj\Debug\Queue.exe.config
